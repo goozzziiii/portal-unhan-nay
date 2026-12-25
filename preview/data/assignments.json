@@ -1,5 +1,14 @@
 {
   "schemaVersion": 1,
-  "message": "Belum ada tugas aktif.",
-  "assignments": []
+  "message": "PR Nay",
+  "assignments": [
+    {
+      "id": "nay-20261228-tryout01",
+      "title": "Tryout TKD UNHAN Paket 1",
+      "deadline": "2026-12-28",
+      "duration": 110,
+      "priority": "PR",
+      "instruction": "Kerjakan 120 soal secara mandiri dalam mode simulasi."
+    }
+  ]
 }
