@@ -8,7 +8,73 @@
       "deadline": "2026-12-28",
       "duration": 110,
       "priority": "PR",
+      "instruction": "Kerjakan 120 soal secara mandiri dalam mode simulasi.",
+      "type": "tryout",
+      "file": "tryout/tryout-01-tkd-unhan.html"
+    },
+    {
+      "id": "nay-20261228-sil03",
+      "title": "Evaluasi Silogisme Paket 03",
+      "deadline": "2026-12-28",
+      "priority": "PR",
+      "type": "evaluasi",
+      "file": "evaluasi/evaluasi-silogisme-paket-03.html",
+      "instruction": "Kerjakan 30 soal secara mandiri tanpa batas waktu."
+    },
+    {
+      "id": "nay-20261228-kd03",
+      "title": "Evaluasi Kecukupan Data Paket 03",
+      "deadline": "2026-12-28",
+      "priority": "PR",
+      "type": "evaluasi",
+      "file": "evaluasi/evaluasi-kecukupan-data-paket-03.html",
+      "instruction": "Kerjakan 20 soal secara mandiri tanpa batas waktu."
+    },
+    {
+      "id": "nay-20261231-tryout02",
+      "title": "Tryout TKD UNHAN Paket 2",
+      "deadline": "2026-12-31",
+      "priority": "PR",
+      "type": "tryout",
+      "file": "tryout/tryout-02-tkd-unhan.html",
+      "duration": 110,
       "instruction": "Kerjakan 120 soal secara mandiri dalam mode simulasi."
+    },
+    {
+      "id": "nay-20261231-tryout03",
+      "title": "Tryout 3 — RIKPSI",
+      "deadline": "2026-12-31",
+      "priority": "PR",
+      "type": "tryout",
+      "file": "tryout/tryout-03-rikpsi.html",
+      "instruction": "Kerjakan 120 soal secara mandiri dalam mode simulasi."
+    },
+    {
+      "id": "nay-20261231-sin04",
+      "title": "Evaluasi Sinonim Paket 04",
+      "deadline": "2026-12-31",
+      "priority": "PR",
+      "type": "evaluasi",
+      "file": "evaluasi/evaluasi-sinonim-paket-04.html",
+      "instruction": "Kerjakan 50 soal secara mandiri tanpa batas waktu."
+    },
+    {
+      "id": "nay-20261231-sil04",
+      "title": "Evaluasi Silogisme Paket 04",
+      "deadline": "2026-12-31",
+      "priority": "PR",
+      "type": "evaluasi",
+      "file": "evaluasi/evaluasi-silogisme-paket-04.html",
+      "instruction": "Kerjakan 20 soal secara mandiri tanpa batas waktu."
+    },
+    {
+      "id": "nay-20261231-kd04",
+      "title": "Evaluasi Kecukupan Data Paket 04",
+      "deadline": "2026-12-31",
+      "priority": "PR",
+      "type": "evaluasi",
+      "file": "evaluasi/evaluasi-kecukupan-data-paket-04.html",
+      "instruction": "Kerjakan 15 soal secara mandiri tanpa batas waktu."
     }
   ]
 }
