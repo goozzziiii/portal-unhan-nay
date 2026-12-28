@@ -75,6 +75,16 @@
       "type": "evaluasi",
       "file": "evaluasi/evaluasi-kecukupan-data-paket-04.html",
       "instruction": "Kerjakan 15 soal secara mandiri tanpa batas waktu."
+    },
+    {
+      "id": "nay-tiu-unhan-04",
+      "title": "Tryout TIU UNHAN Paket 04",
+      "deadline": "2026-12-31",
+      "duration": 110,
+      "priority": "PR",
+      "type": "tryout",
+      "file": "tryout/tryout-04-tiu-unhan.html",
+      "instruction": "Kerjakan 120 soal selama 110 menit. Unduh jawaban dan serahkan kepada tutor untuk dinilai."
     }
   ]
 }
